@@ -1,4 +1,4 @@
-# nabucommunication
+# convenient
 
 Box to get an ElasticSearch environment quickly up and running in a VM.
 
